@@ -1,0 +1,8 @@
+<configuration>
+    <!-- השתקת כל הלוגים הפנימיים של ZooKeeper -->
+    <logger name="org.apache.zookeeper" level="OFF"/>
+    <logger name="org.apache.zookeeper.ClientCnxn" level="OFF"/>
+
+    <root level="OFF">
+    </root>
+</configuration>
